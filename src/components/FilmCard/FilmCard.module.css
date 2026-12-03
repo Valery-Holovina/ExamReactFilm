@@ -30,3 +30,28 @@
   margin: 6px 0;
   color: #555;
 }
+
+.link {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+.watchlistButton {
+  width: 100%;
+  margin-top: 12px;
+  padding: 11px 14px;
+  border: 1px solid #49694f;
+  border-radius: 8px;
+  background: #49694f;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.watchlistButton:hover {
+  background: #304b37;
+  transform: translateY(-2px);
+}
