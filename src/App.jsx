@@ -1,5 +1,6 @@
 import Header from './components/Header/Header'
 import Footer from './components/Footer/Footer'
+import HomePage from './pages/HomePage'
 import './App.css'
 
 function App() {
@@ -8,7 +9,7 @@ function App() {
       <Header title="Кінотека Ghibli" />
 
       <main>
-        <h1>Фільми студії Ghibli</h1>
+        <HomePage />
       </main>
 
       <Footer author="Your Name" />
