@@ -261,3 +261,165 @@ main {
     padding: 24px 20px;
   }
 }
+
+
+
+
+
+
+.login-page {
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 45px 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 38px;
+  background: #ffffff;
+  border: 1px solid #e8e9df;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(48, 75, 55, 0.07);
+}
+
+.login-card h1 {
+  margin: 0 0 10px;
+  color: #304b37;
+  font-family: Georgia, serif;
+  font-size: 30px;
+}
+
+.login-card > p {
+  margin-bottom: 28px;
+  color: #858b80;
+  font-size: 14px;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-card label {
+  margin-bottom: 8px;
+  color: #405d43;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.login-card input {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 13px;
+  border: 1px solid #dfe3d9;
+  border-radius: 8px;
+  outline: none;
+  background: #fafbf8;
+  color: #354638;
+  font-size: 14px;
+}
+
+.login-card input:focus {
+  border-color: #66836a;
+  box-shadow: 0 0 0 3px rgba(102, 131, 106, 0.12);
+}
+
+.login-card button {
+  margin-top: 5px;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #49694f;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.login-card button:hover {
+  background: #304b37;
+}
+
+.login-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-card > a {
+  display: block;
+  margin-top: 22px;
+  color: #667366;
+  font-size: 13px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.login-card > a:hover {
+  color: #304b37;
+}
+
+.login-error {
+  margin: 0 0 15px;
+  color: #b74747;
+  font-size: 13px;
+}
+.profile-page {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 25px 60px;
+}
+
+.profile-page h1 {
+  margin-bottom: 30px;
+  color: #304b37;
+  font-family: Georgia, serif;
+  font-size: 32px;
+}
+
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  padding: 35px;
+  background: #fff;
+  border: 1px solid #e8e9df;
+  border-radius: 14px;
+}
+
+.profile-card img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #e8e9df;
+}
+
+.profile-card h2 {
+  margin: 0 0 20px;
+  color: #304b37;
+  font-family: Georgia, serif;
+  font-size: 25px;
+}
+
+.profile-card p {
+  margin: 12px 0;
+  color: #667366;
+  font-size: 14px;
+}
+
+.profile-card strong {
+  color: #304b37;
+}
+
+@media (max-width: 600px) {
+  .profile-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px;
+    gap: 20px;
+  }
+}

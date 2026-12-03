@@ -1,8 +1,11 @@
 
 import { Link } from 'react-router'
+import { useAuth } from '../../context/AuthContext'
 import styles from './Header.module.css'
 
 function Header({ title }) {
+  const { user, logout } = useAuth()
+
   return (
     <header className={styles.header}>
       <div className={styles.container}>
@@ -18,6 +21,25 @@ function Header({ title }) {
           <Link to="/watchlist" className={styles.navLink}>
             Обране
           </Link>
+
+          {user ? (
+            <>
+             <Link to="/profile" className={styles.userName}>
+  {user.firstName}
+</Link>
+
+              <button
+                className={styles.authButton}
+                onClick={logout}
+              >
+                Вийти
+              </button>
+            </>
+          ) : (
+            <Link to="/login" className={styles.loginLink}>
+              Увійти
+            </Link>
+          )}
         </nav>
       </div>
     </header>
@@ -25,4 +47,5 @@ function Header({ title }) {
 }
 
 export default Header
+
 

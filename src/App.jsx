@@ -2,11 +2,15 @@ import { BrowserRouter, Routes, Route } from 'react-router'
 
 import Header from './components/Header/Header'
 import Footer from './components/Footer/Footer'
+import ProtectedRoute from './components/ProtectedRoute/ProtectedRoute'
 
 import HomePage from './pages/HomePage'
 import FilmPage from './pages/FilmPage'
 import NotFoundPage from './pages/NotFoundPage'
 import WatchlistPage from './pages/WatchlistPage'
+import LoginPage from './pages/LoginPage'
+import ProfilePage from './pages/ProfilePage'
+
 import './App.css'
 
 function App() {
@@ -19,12 +23,30 @@ function App() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/film/:id" element={<FilmPage />} />
-            <Route path="/watchlist" element={<WatchlistPage />} />
+            <Route
+  path="/watchlist"
+  element={
+    <ProtectedRoute>
+      <WatchlistPage />
+    </ProtectedRoute>
+  }
+/>
+            <Route path="/login" element={<LoginPage />} />
+
+            <Route
+              path="/profile"
+              element={
+                <ProtectedRoute>
+                  <ProfilePage />
+                </ProtectedRoute>
+              }
+            />
+
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </main>
 
-        <Footer author="Your Name" />
+        <Footer author="Films" />
       </div>
     </BrowserRouter>
   )

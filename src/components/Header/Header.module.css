@@ -59,3 +59,53 @@
   }
 }
 
+
+.userName {
+  color: #49694f;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.loginLink {
+  padding: 9px 18px;
+  border-radius: 7px;
+  background: #49694f;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.loginLink:hover {
+  background: #304b37;
+}
+
+.authButton {
+  padding: 9px 18px;
+  border: 1px solid #dfe3d9;
+  border-radius: 7px;
+  background: transparent;
+  color: #49694f;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.authButton:hover {
+  background: #f0f2e9;
+  border-color: #49694f;
+}
+.userName {
+  color: #49694f;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.userName:hover {
+  color: #304b37;
+}
